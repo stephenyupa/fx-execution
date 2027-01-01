@@ -1,0 +1,7 @@
+period,max_age_s,fx_days,candidates,missing,stale,eligible,eligible_minutes
+calibration_2023,30,13,1794,43,154,1597,15970
+calibration_2023,10,13,1794,43,698,1053,10530
+test_2023,30,10,1380,20,79,1281,12810
+test_2023,10,10,1380,20,444,916,9160
+validation_2026,30,32,4416,71,243,4102,41020
+validation_2026,10,32,4416,71,1538,2807,28070

@@ -1,0 +1,95 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 980 475' width='980' height='475' font-family='DejaVu Sans, sans-serif'>
+<title>Mean savings against TWAP in USD per ten million euros, with 95% bootstrap intervals</title>
+<rect width='980' height='475' fill='#ffffff'/>
+<text x='24' y='36' font-size='24' fill='#142c43' text-anchor='start'>Savings relative to TWAP</text>
+<text x='24' y='64' font-size='15' fill='#52677a' text-anchor='start'>USD per €10 million order  ·  Positive values favor the spread-aware schedule</text>
+<text x='24' y='105' font-size='14' fill='#52677a' text-anchor='start'>Sample</text>
+<text x='119' y='105' font-size='14' fill='#52677a' text-anchor='start'>Side</text>
+<text x='181' y='105' font-size='14' fill='#52677a' text-anchor='start'>Pips</text>
+<text x='771' y='105' font-size='14' fill='#52677a' text-anchor='end'>Mean</text>
+<text x='874' y='105' font-size='14' fill='#52677a' text-anchor='middle'>95% interval</text>
+<path d='M24 118 L956 118' stroke='#cbd5df' stroke-width='1'/>
+<path d='M24 268 L956 268' stroke='#cbd5df' stroke-width='1'/>
+<text x='252' y='105' font-size='14' fill='#52677a' text-anchor='middle'>−15</text>
+<path d='M252 119 L252 417' stroke='#e5edf2' stroke-width='1'/>
+<text x='322' y='105' font-size='14' fill='#52677a' text-anchor='middle'>−10</text>
+<path d='M322 119 L322 417' stroke='#e5edf2' stroke-width='1'/>
+<text x='392' y='105' font-size='14' fill='#52677a' text-anchor='middle'>−5</text>
+<path d='M392 119 L392 417' stroke='#e5edf2' stroke-width='1'/>
+<text x='462' y='105' font-size='14' fill='#52677a' text-anchor='middle'>0</text>
+<path d='M462 119 L462 417' stroke='#8294a4' stroke-width='2'/>
+<text x='532' y='105' font-size='14' fill='#52677a' text-anchor='middle'>+5</text>
+<path d='M532 119 L532 417' stroke='#e5edf2' stroke-width='1'/>
+<text x='602' y='105' font-size='14' fill='#52677a' text-anchor='middle'>+10</text>
+<path d='M602 119 L602 417' stroke='#e5edf2' stroke-width='1'/>
+<text x='672' y='105' font-size='14' fill='#52677a' text-anchor='middle'>+15</text>
+<path d='M672 119 L672 417' stroke='#e5edf2' stroke-width='1'/>
+<text x='24' y='146' font-size='16' fill='#142c43' text-anchor='start'>2023</text>
+<text x='119' y='146' font-size='15' fill='#142c43' text-anchor='start'>Buy</text>
+<text x='182' y='146' font-size='15' fill='#3d5eaa' text-anchor='start'>1.0</text>
+<path d='M335 141 L602 141' stroke='#3d5eaa' stroke-width='3'/>
+<path d='M335 136 L335 146' stroke='#3d5eaa' stroke-width='2'/>
+<path d='M602 136 L602 146' stroke='#3d5eaa' stroke-width='2'/>
+<circle cx='472' cy='141' r='6' fill='#3d5eaa' stroke='white' stroke-width='1.5'/>
+<text x='771' y='146' font-size='15' fill='#142c43' text-anchor='end'>+0.73</text>
+<text x='874' y='146' font-size='14' fill='#52677a' text-anchor='middle'>−9.08 to +10.00</text>
+<text x='119' y='182' font-size='15' fill='#142c43' text-anchor='start'>Buy</text>
+<text x='182' y='182' font-size='15' fill='#007663' text-anchor='start'>0.4</text>
+<path d='M281 177 L559 177' stroke='#007663' stroke-width='3'/>
+<path d='M281 172 L281 182' stroke='#007663' stroke-width='2'/>
+<path d='M559 172 L559 182' stroke='#007663' stroke-width='2'/>
+<circle cx='434' cy='177' r='6' fill='#007663' stroke='white' stroke-width='1.5'/>
+<text x='771' y='182' font-size='15' fill='#142c43' text-anchor='end'>−2.03</text>
+<text x='874' y='182' font-size='14' fill='#52677a' text-anchor='middle'>−12.96 to +6.96</text>
+<text x='119' y='218' font-size='15' fill='#142c43' text-anchor='start'>Sell</text>
+<text x='182' y='218' font-size='15' fill='#3d5eaa' text-anchor='start'>1.0</text>
+<path d='M337 213 L599 213' stroke='#3d5eaa' stroke-width='3'/>
+<path d='M337 208 L337 218' stroke='#3d5eaa' stroke-width='2'/>
+<path d='M599 208 L599 218' stroke='#3d5eaa' stroke-width='2'/>
+<circle cx='462' cy='213' r='6' fill='#3d5eaa' stroke='white' stroke-width='1.5'/>
+<text x='771' y='218' font-size='15' fill='#142c43' text-anchor='end'>−0.01</text>
+<text x='874' y='218' font-size='14' fill='#52677a' text-anchor='middle'>−8.94 to +9.77</text>
+<text x='119' y='254' font-size='15' fill='#142c43' text-anchor='start'>Sell</text>
+<text x='182' y='254' font-size='15' fill='#007663' text-anchor='start'>0.4</text>
+<path d='M401 249 L674 249' stroke='#007663' stroke-width='3'/>
+<path d='M401 244 L401 254' stroke='#007663' stroke-width='2'/>
+<path d='M674 244 L674 254' stroke='#007663' stroke-width='2'/>
+<circle cx='523' cy='249' r='6' fill='#007663' stroke='white' stroke-width='1.5'/>
+<text x='771' y='254' font-size='15' fill='#142c43' text-anchor='end'>+4.33</text>
+<text x='874' y='254' font-size='14' fill='#52677a' text-anchor='middle'>−4.37 to +15.17</text>
+<text x='24' y='296' font-size='16' fill='#142c43' text-anchor='start'>2026</text>
+<text x='119' y='296' font-size='15' fill='#142c43' text-anchor='start'>Buy</text>
+<text x='182' y='296' font-size='15' fill='#3d5eaa' text-anchor='start'>1.0</text>
+<path d='M453 291 L529 291' stroke='#3d5eaa' stroke-width='3'/>
+<path d='M453 286 L453 296' stroke='#3d5eaa' stroke-width='2'/>
+<path d='M529 286 L529 296' stroke='#3d5eaa' stroke-width='2'/>
+<circle cx='487' cy='291' r='6' fill='#3d5eaa' stroke='white' stroke-width='1.5'/>
+<text x='771' y='296' font-size='15' fill='#142c43' text-anchor='end'>+1.82</text>
+<text x='874' y='296' font-size='14' fill='#52677a' text-anchor='middle'>−0.63 to +4.80</text>
+<text x='119' y='332' font-size='15' fill='#142c43' text-anchor='start'>Buy</text>
+<text x='182' y='332' font-size='15' fill='#007663' text-anchor='start'>0.4</text>
+<path d='M547 327 L659 327' stroke='#007663' stroke-width='3'/>
+<path d='M547 322 L547 332' stroke='#007663' stroke-width='2'/>
+<path d='M659 322 L659 332' stroke='#007663' stroke-width='2'/>
+<circle cx='600' cy='327' r='6' fill='#007663' stroke='white' stroke-width='1.5'/>
+<text x='771' y='332' font-size='15' fill='#142c43' text-anchor='end'>+9.86</text>
+<text x='874' y='332' font-size='14' fill='#52677a' text-anchor='middle'>+6.05 to +14.04</text>
+<text x='119' y='368' font-size='15' fill='#142c43' text-anchor='start'>Sell</text>
+<text x='182' y='368' font-size='15' fill='#3d5eaa' text-anchor='start'>1.0</text>
+<path d='M415 363 L495 363' stroke='#3d5eaa' stroke-width='3'/>
+<path d='M415 358 L415 368' stroke='#3d5eaa' stroke-width='2'/>
+<path d='M495 358 L495 368' stroke='#3d5eaa' stroke-width='2'/>
+<circle cx='459' cy='363' r='6' fill='#3d5eaa' stroke='white' stroke-width='1.5'/>
+<text x='771' y='368' font-size='15' fill='#142c43' text-anchor='end'>−0.25</text>
+<text x='874' y='368' font-size='14' fill='#52677a' text-anchor='middle'>−3.38 to +2.35</text>
+<text x='119' y='404' font-size='15' fill='#142c43' text-anchor='start'>Sell</text>
+<text x='182' y='404' font-size='15' fill='#007663' text-anchor='start'>0.4</text>
+<path d='M460 399 L562 399' stroke='#007663' stroke-width='3'/>
+<path d='M460 394 L460 404' stroke='#007663' stroke-width='2'/>
+<path d='M562 394 L562 404' stroke='#007663' stroke-width='2'/>
+<circle cx='515' cy='399' r='6' fill='#007663' stroke='white' stroke-width='1.5'/>
+<text x='771' y='404' font-size='15' fill='#142c43' text-anchor='end'>+3.78</text>
+<text x='874' y='404' font-size='14' fill='#52677a' text-anchor='middle'>−0.14 to +7.17</text>
+<path d='M24 420 L956 420' stroke='#cbd5df' stroke-width='1'/>
+<text x='24' y='452' font-size='14' fill='#52677a' text-anchor='start'>Intervals resample FX days. Each side uses 1,281 test windows in 2023 and 4,102 in 2026.</text>
+</svg>

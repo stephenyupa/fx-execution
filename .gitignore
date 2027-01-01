@@ -1,2 +1,8 @@
 *.class
 .DS_Store
+# Local quotes stay out of source control.
+/data/
+**/eurusd_ticks_raw.csv
+**/DAT_ASCII_EURUSD_*.csv
+**/HISTDATA_COM_ASCII_EURUSD_*.zip
+/replay-output/
